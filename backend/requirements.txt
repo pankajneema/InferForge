@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+supabase
+python-jose
+pydantic[email]
+celery
+redis
+python-multipart
+httpx
+python-dotenv
